@@ -1,0 +1,17 @@
+# Observatory / CONTINUUM-001
+scene 1280x720 fps 30 duration 8
+background #07111f
+view x -6..6 y -3.375..3.375
+title "MATHEMATICAL–PHYSICAL CONTINUUM" subtitle "A typed bridge specification · status UNRESOLVED" from 0 to 3
+palette aurora #071022 #2f6fb2 #8be9d8 #ffd479
+param t from 0 to 1 over 0..8 ease inOut
+function ring(x) = 1.8 + 0.12*sin(3*x+t*2)
+plot ring(x)*cos(x) color #7ad7ff width 2
+plot ring(x)*sin(x) color #8be9d8 width 2
+label "M0  FORMAL LANGUAGE" at -5.3 2.4
+label "M1  MATHEMATICAL STRUCTURE" at -5.3 1.8
+label "M2  DYNAMICS" at -5.3 1.2
+label "M3  PHYSICAL INTERPRETATION" at -5.3 0.6
+label "M4  EMPIRICAL INTERFACE" at -5.3 0.0
+label "G0–G5  RECOVERY GATES" at 2.4 -2.3
+caption "Conceptual architecture only · no universal mathematical-to-physical derivation established" from 0 to 8
