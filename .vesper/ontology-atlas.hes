@@ -1,0 +1,16 @@
+# Observatory / MOC-001 ontology index
+scene 1280x720 fps 30 duration 6
+background #07111f
+view x -6..6 y -3.375..3.375
+title "OBSERVATORY" subtitle "Evidence-bounded research ontology" from 0 to 2
+palette aurora #071022 #2f6fb2 #8be9d8 #ffd479
+param t from 0 to 1 over 0..6 ease inOut
+parametric 2.4*cos(u), 1.5*sin(u) u 0..tau
+plot 1.6*cos(x+t) color #7ad7ff width 2
+label "22 ONTOLOGY SECTORS" at -5.1 2.4
+label "EQUATION INDEX" at -5.1 1.8
+label "TYPED QUANTITY REGISTRY" at -5.1 1.2
+label "INTERFACE MAP · UNRESOLVED" at -5.1 0.6
+label "FINDING LEDGER" at -5.1 0.0
+label "SOURCE PROVENANCE" at -5.1 -0.6
+caption "Counts describe the documented snapshot; do not interpret structural checks as physical validation." from 0 to 6
