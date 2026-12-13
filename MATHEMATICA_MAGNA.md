@@ -1,8 +1,8 @@
 # MATHEMATICA MAGNA — Observatory integration
 
 **Programme:** WEAVER NEXUS 369 ∞  
-**Source:** user-supplied consolidated research overview, 13 December 2026.  
-**Integration status:** programme map linked; source-level ingestion and verification remain pending.
+**Source provenance:** Ryan (“Architect Weaver”), material shared from X via ChatGPT chat-share in the Monolithic LLC Chatroom, as reported by Matthew. Original post, account identity, authorship, and reuse permissions have not been independently authenticated.  
+**Integration status:** Monolithic/EFMW programme map linked; source-level ingestion and verification remain pending. Editorial integration does not transfer authorship or ownership.
 
 ## Purpose
 
