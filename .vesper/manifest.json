@@ -1,0 +1,11 @@
+{
+  "schema": "vesper-research-manifest/v1",
+  "project": "Observatory",
+  "studio": "https://vesper.cicada71.net/",
+  "source_repository": "enuminous/Observatory",
+  "scenes": [
+    {"id":"continuum-bridge","title":"Mathematical–Physical Continuum Bridge","playbook":"continuum-bridge.hes","inputs":["../CONTINUUM_BRIDGE.md"],"status":"UNRESOLVED","purpose":"Conceptual five-layer bridge and recovery gates; not a physical derivation."},
+    {"id":"ontology-atlas","title":"Ontology Atlas","playbook":"ontology-atlas.hes","inputs":["../data/catalog.json"],"status":"STRUCTURAL_SNAPSHOT","purpose":"Visual index of registered ontology sectors; not a proof graph."}
+  ],
+  "policy": {"preserve_source_status":true,"require_source_commit":true,"no_implicit_physical_validation":true}
+}
