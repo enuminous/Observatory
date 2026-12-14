@@ -8,6 +8,11 @@ Research: Matthew Chenoweth Wright / Monolithic LLC · Original snapshot: 8 Nove
 
 ## Website and deployment
 
+## Research network
+
+- [Complete cross-project research network](RESEARCH_NETWORK.md) — canonical directory of physics labs, ORION/cognition projects, quantum geometry, formal verification, and publication repositories.
+
+
 **Intended Pages URL:** https://enuminous.github.io/Observatory/
 
 The repository is public, but the website will not be publicly served until GitHub Pages is enabled and a deployment succeeds. The included workflow deploys after running static tests. For an empty/new repository, visit [Settings → Pages](https://github.com/enuminous/Observatory/settings/pages) and set the build source to **GitHub Actions**, then run or rerun the deployment workflow. The default GitHub Actions token cannot create repository Pages settings.
